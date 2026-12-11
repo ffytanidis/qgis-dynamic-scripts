@@ -73,6 +73,11 @@
     "name": "Refresh SSoT",
     "hover_text": "Runs Parent and connection assignments, then quality checks, if critical error count = 0, then refresh SSoT mviews",
     "url": "https://raw.githubusercontent.com/ffytanidis/qgis-dynamic-scripts/main/scripts/refresh_ssot.py"
+  },
+  {
+    "name": "Kpler AIS-Historical",
+    "hover_text": "Vessel positions from Kpler Ais-Historical API",
+    "url": "https://raw.githubusercontent.com/ffytanidis/qgis-dynamic-scripts/main/scripts/kpler_ais_historical.py"
   }
 ]
 
